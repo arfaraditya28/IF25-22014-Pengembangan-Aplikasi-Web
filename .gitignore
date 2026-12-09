@@ -3,3 +3,12 @@ solusi/
 src/
 RPS_MK_IF25-22014.pdf
 .DS_Store
+
+# Python
+.venv/
+__pycache__/
+
+# Next.js / Node
+node_modules/
+.next/
+next-env.d.ts
