@@ -12,3 +12,10 @@ __pycache__/
 node_modules/
 .next/
 next-env.d.ts
+
+# Rahasia
+.env
+
+
+# kode React website UTS tetap ikut
+!**/uts-paw/app/src/
